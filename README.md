@@ -77,6 +77,7 @@ I will keep adding new problems as I continue learning and solving.
 | [0088-merge-sorted-array](https://github.com/Maansi-Gaur/DSA-with-Cpp/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Maansi-Gaur/DSA-with-Cpp/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Maansi-Gaur/DSA-with-Cpp/tree/main/0123-best-time-to-buy-and-sell-stock-iii/) | Hard |
+| [0134-gas-station](https://github.com/Maansi-Gaur/DSA-with-Cpp/tree/main/0134-gas-station/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Maansi-Gaur/DSA-with-Cpp/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/Maansi-Gaur/DSA-with-Cpp/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Maansi-Gaur/DSA-with-Cpp/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -246,6 +247,7 @@ I will keep adding new problems as I continue learning and solving.
 | [0044-wildcard-matching](https://github.com/Maansi-Gaur/DSA-with-Cpp/tree/main/0044-wildcard-matching/) | Hard |
 | [0045-jump-game-ii](https://github.com/Maansi-Gaur/DSA-with-Cpp/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/Maansi-Gaur/DSA-with-Cpp/tree/main/0055-jump-game/) | Medium |
+| [0134-gas-station](https://github.com/Maansi-Gaur/DSA-with-Cpp/tree/main/0134-gas-station/) | Medium |
 | [0316-remove-duplicate-letters](https://github.com/Maansi-Gaur/DSA-with-Cpp/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0402-remove-k-digits](https://github.com/Maansi-Gaur/DSA-with-Cpp/tree/main/0402-remove-k-digits/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Maansi-Gaur/DSA-with-Cpp/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
